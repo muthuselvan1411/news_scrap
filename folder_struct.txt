@@ -1,0 +1,50 @@
+news_scraper/
+│
+├── app.py                     # Entry point
+├── scheduler.py               # Runs scraper every 5 min
+├── requirements.txt
+├── .env
+├── config.py
+│
+├── database/
+│   ├── db.py
+│   ├── models.py
+│   └── news.db
+│
+├── scrapers/
+│   ├── base_scraper.py
+│   ├── bbc_scraper.py
+│   ├── hindu_scraper.py
+│   ├── reuters_scraper.py
+│   └── rss_scraper.py
+│
+├── services/
+│   ├── article_service.py
+│   ├── dedup_service.py
+│   └── storage_service.py
+│
+├── parsers/
+│   ├── article_parser.py
+│   └── content_cleaner.py
+│
+├── utils/
+│   ├── logger.py
+│   ├── helpers.py
+│   └── date_utils.py
+│
+├── logs/
+│   ├── scraper.log
+│   └── error.log
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── exports/
+│
+├── tests/
+│   ├── test_scraper.py
+│   ├── test_database.py
+│   └── test_parser.py
+│
+└── docs/
+    └── architecture.md
